@@ -1,0 +1,21 @@
+{
+    "schema": 1,
+    "author": "RealLaksh221",
+    "presets": [
+        {
+            "id": "material_clean",
+            "name": "Material_clean",
+            "description": "Ahh man idk what to write here",
+            "version": "1.0.0",
+            "configVersion": 35,
+            "path": "presets/material_clean",
+            "updatedAt": "2026-12-12T21:40:47Z",
+            "wallpaper": "presets/material_clean/wallpaper.png",
+            "banner": "presets/material_clean/banner.png",
+            "screenshots": [
+                "presets/material_clean/screenshots/1-83b23528.png",
+                "presets/material_clean/screenshots/2-df106e38.png"
+            ]
+        }
+    ]
+}
