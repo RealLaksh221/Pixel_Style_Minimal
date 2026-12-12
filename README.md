@@ -4,7 +4,7 @@ Community presets collection for [Illogical Impulse](https://github.com/vaxerski
 
 ## Available Presets
 
-- **Material_clean** (`material_clean`, v1.0.0) — Ahh man idk what to write here
+- **Material_clean** (`material_clean`, v1.0.1) — Ahh man idk what to write here
 
 ## How to Install
 

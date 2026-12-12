@@ -3,7 +3,7 @@
     "name": "Material_clean",
     "author": "RealLaksh221",
     "description": "Ahh man idk what to write here",
-    "version": "1.0.0",
+    "version": "1.0.1",
     "configVersion": 35,
     "config": "config.json",
     "screenshots": [
@@ -11,6 +11,11 @@
         "screenshots/2-df106e38.png"
     ],
     "changelog": [
+        {
+            "version": "1.0.1",
+            "date": "2026-12-12",
+            "notes": "patch"
+        },
         {
             "version": "1.0.0",
             "date": "2026-12-12",

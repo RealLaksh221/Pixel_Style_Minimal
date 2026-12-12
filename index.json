@@ -6,10 +6,10 @@
             "id": "material_clean",
             "name": "Material_clean",
             "description": "Ahh man idk what to write here",
-            "version": "1.0.0",
+            "version": "1.0.1",
             "configVersion": 35,
             "path": "presets/material_clean",
-            "updatedAt": "2026-12-12T21:40:47Z",
+            "updatedAt": "2026-12-12T21:41:55Z",
             "wallpaper": "presets/material_clean/wallpaper.png",
             "banner": "presets/material_clean/banner.png",
             "screenshots": [
